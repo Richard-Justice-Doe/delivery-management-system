@@ -178,4 +178,8 @@ The waybill includes tracking ID, sender/recipient, package, driver, and a CODE1
 - `SR-20260820-K4M2` — delivered  
 - `SR-20260824-P9Q1` — in transit  
 - `SR-20260825-H7R3` — picked up  
-- `SR-20260825-W2N8` — pending, unassigned  
+- `SR-20260825-W2N8` — pending, unassigned
+
+## Contributors
+
+- [Richard Justice Doe](https://github.com/Richard-Justice-Doe) — author  
